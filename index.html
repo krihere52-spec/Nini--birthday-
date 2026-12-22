@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>Happy 15th Birthday, My Love 💗</title>
+<style>
+:root{--pink:#ff6f9f;--deep:#a83b68;--cream:#fff8f5;--ink:#563b49}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(145deg,#fff8f5,#ffe7f0 48%,#fce9ff);overflow-x:hidden}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:55px 20px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#f6a9c4;opacity:.35;font-size:150px}.hero:before{left:4%;top:10%;transform:rotate(-18deg)}.hero:after{right:5%;bottom:8%;font-size:190px}
+.hero-inner{position:relative;z-index:1;max-width:760px}
+.kicker{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:var(--deep)}
+h1{font-size:clamp(42px,9vw,86px);line-height:1.02;margin:18px 0;color:#b84473;font-weight:normal}
+.hero p{font-size:clamp(17px,3vw,22px);line-height:1.7;margin:18px auto;max-width:580px}
+.pill{display:inline-block;background:#fff;border:1px solid #ffd0df;border-radius:99px;padding:11px 19px;color:#a83b68;font:13px Arial,sans-serif;box-shadow:0 8px 25px #c75a7c18}
+.btn{border:0;border-radius:99px;padding:14px 23px;background:linear-gradient(110deg,#ff6f9f,#c85c9d);color:white;font: bold 14px Arial,sans-serif;cursor:pointer;box-shadow:0 9px 22px #c85c9d38;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+section{padding:70px 18px}.wrap{max-width:900px;margin:auto}
+.section-title{text-align:center;font-size:clamp(30px,6vw,46px);font-weight:normal;color:#b84473;margin:0 0 12px}
+.sub{text-align:center;font:14px Arial,sans-serif;color:#916c7c;margin:0 auto 35px;line-height:1.6}
+.cake-card,.letter,.album-shell{background:#ffffffc9;border:1px solid #fff;box-shadow:0 18px 55px #9d46621a;border-radius:28px;padding:28px}
+.cake-area{display:grid;place-items:center;min-height:290px;position:relative}
+.cake{position:relative;width:220px;height:180px;cursor:pointer;filter:drop-shadow(0 12px 10px #b85b7930);transition:transform .25s}
+.cake:hover{transform:translateY(-4px)}
+.plate{position:absolute;bottom:8px;left:0;width:220px;height:20px;background:#f4c5d3;border-radius:50%;border-bottom:5px solid #e7a7bc}
+.layer{position:absolute;left:20px;width:180px;height:55px;background:linear-gradient(#ffb2c8,#f17da2);border-radius:12px 12px 18px 18px;border-bottom:7px solid #df668e}
+.layer.bottom{bottom:23px}.layer.top{bottom:70px;left:35px;width:150px;height:48px;background:linear-gradient(#ffe1e9,#ffabc4);border-bottom:6px solid #ed8aaa}
+.icing{position:absolute;bottom:103px;left:35px;width:150px;height:18px;background:#fff1f4;border-radius:50%}
+.drip{position:absolute;bottom:87px;left:57px;width:15px;height:22px;background:#fff1f4;border-radius:0 0 10px 10px;box-shadow:34px 4px #fff1f4,70px -1px #fff1f4,105px 3px #fff1f4}
+.candle{position:absolute;bottom:120px;left:103px;width:13px;height:45px;background:repeating-linear-gradient(45deg,#fff 0 6px,#f18bb0 6px 12px);border-radius:4px}
+.flame{position:absolute;bottom:164px;left:101px;width:17px;height:24px;background:radial-gradient(ellipse at 50% 70%,#fff6a6 0 25%,#ffb52e 48%,#ff754e 75%);border-radius:50% 50% 50% 50%;transform:rotate(8deg);animation:flicker .7s infinite alternate;transform-origin:bottom}
+@keyframes flicker{to{transform:rotate(-8deg) scale(.88)}}
+.cake.cut .flame{display:none}.cake.cut .top{transform:translate(38px,-8px) rotate(12deg);transition:.5s}.cake.cut .drip{opacity:.5}
+.hint{text-align:center;font:13px Arial,sans-serif;color:#a05e79;margin-top:0}
+.wish{display:none;text-align:center;color:#a83b68;font-size:21px;line-height:1.5;margin:8px auto 0}.wish.show{display:block}
+.letter{max-width:760px;margin:auto;font-size:18px;line-height:1.85;white-space:pre-line}
+.signature{font-style:italic;text-align:right;color:#b84473;margin-top:18px}
+.album-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.photo{min-height:180px;border-radius:19px;background:linear-gradient(135deg,#ffe0eb,#f4dfff);display:grid;place-items:center;text-align:center;padding:18px;overflow:hidden;position:relative;color:#9e5575}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo span{font:13px Arial,sans-serif;position:relative;z-index:1;background:#ffffffc9;border-radius:20px;padding:8px 12px}
+.photo.has-image span{display:none}
+.album-note{text-align:center;font:13px Arial,sans-serif;color:#987486;margin:18px 0 0;line-height:1.6}
+footer{text-align:center;padding:35px 15px 55px;color:#a15e7a;font-size:15px}
+.hearts{font-size:23px;letter-spacing:8px;color:#ed7fa5}
+@media(min-width:650px){.album-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.photo{min-height:220px}}
+@media(max-width:420px){.cake-card,.letter,.album-shell{padding:20px}.letter{font-size:16px}.photo{min-height:145px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="kicker">Made especially for Nini</div>
+  <h1>Happy 15th<br>Birthday, Nini! 💗</h1>
+  <p>December 23 is a little brighter because it's the day you came into this world. Today is all about you, your smile, and every lovely thing that makes you special.</p>
+  <div class="pill">December 23 · Your special day ✨</div>
+  <p><a href="#cake"><button class="btn">Let's celebrate! ↓</button></a></p>
+ </div>
+</header>
+
+<section id="cake">
+ <div class="wrap">
+  <h2 class="section-title">Make a birthday wish 🎂</h2>
+  <p class="sub">Close your eyes, think of a beautiful wish, then tap the cake to cut it!</p>
+  <div class="cake-card">
+   <div class="cake-area">
+    <div class="cake" id="cakeArt" role="button" tabindex="0" aria-label="Tap to cut the birthday cake">
+     <div class="plate"></div><div class="layer bottom"></div><div class="layer top"></div><div class="icing"></div><div class="drip"></div><div class="candle"></div><div class="flame"></div>
+    </div>
+   </div>
+   <p class="hint" id="cakeHint">Tap the cake to cut your first slice 💕</p>
+   <p class="wish" id="wish">Yay! You made your wish! May this new year bring you joy, laughter, courage, and countless lovely memories. 💖</p>
+  </div>
+ </div>
+</section>
+
+<section id="letter">
+ <div class="wrap">
+  <h2 class="section-title">A letter for you 💌</h2>
+  <p class="sub">For Nini, on her special day</p>
+  <article class="letter">
+Happy 15th birthday, Nini! ❤️
+
+I hope today reminds you how special you are and how much happiness you bring to the people around you. Your smile can make an ordinary day feel brighter, and your laughter is one of those little things that can make a moment unforgettable. I hope this year gives you many reasons to smile, new things to discover, wonderful memories to make, and the confidence to keep becoming the person you dream of being.
+
+I may not always find the perfect words, but I want you to know that I appreciate you. Thank you for the sweet conversations, the funny moments, and all the little memories that mean so much. I hope you never feel that you have to be perfect. You are allowed to learn, grow, make mistakes, change your mind, and chase your own dreams. Keep being curious, kind, brave, and wonderfully yourself.
+
+On your birthday, I wish you good health, peace, success in the things you care about, and friends and family who make you feel loved and supported. May every challenge teach you something and every happy surprise give you a story to remember. Keep smiling, keep dreaming big, and never forget that you deserve kindness and respect.
+
+Enjoy your cake, make the biggest wish, take lots of pictures, and let yourself have the happiest day. Happy birthday once again! I’m cheering for you today and always. 💗
+   <div class="signature">With lots of love, always 💕</div>
+  </article>
+ </div>
+</section>
+
+<section id="album">
+ <div class="wrap">
+  <h2 class="section-title">My beautiful wife 📸</h2>
+  <p class="sub">A little album for lovely memories</p>
+  <div class="album-shell">
+   <div class="album-grid">
+    <div class="photo"><span>Photo 1 — Our favourite memory ♡</span></div>
+    <div class="photo"><span>Photo 2 — Your beautiful smile ♡</span></div>
+    <div class="photo"><span>Photo 3 — A moment to remember ♡</span></div>
+    <div class="photo"><span>Photo 4 — Sweet memories ♡</span></div>
+    <div class="photo"><span>Photo 5 — Always picture-perfect ♡</span></div>
+   </div>
+   <p class="album-note">To add your own pictures, put them in the website folder and replace each photo box in index.html with an image tag. See the README for the easy steps.</p>
+  </div>
+ </div>
+</section>
+
+<footer><div class="hearts">♡ ♥ ♡</div><p>Made especially for your 15th birthday · December 23</p><p>Nini, may your day be as lovely as your heart. ✨</p></footer>
+<script>
+const cake=document.getElementById('cakeArt');
+function cutCake(){if(cake.classList.contains('cut'))return;cake.classList.add('cut');document.getElementById('cakeHint').textContent='The cake is cut! Now make your wish! 🎉';document.getElementById('wish').classList.add('show');}
+cake.addEventListener('click',cutCake);
+cake.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cutCake();}});
+</script>
+</body>
+</html>
